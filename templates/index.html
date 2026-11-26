@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MANU API HUB | Gestión de servicios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">M</div><div><b>MANU</b><span>API HUB</span></div></div>
+  <div class="side-label">PLATAFORMAS</div>
+  <a class="nav active" href="#inicio">⌂ <span>Resumen general</span></a>
+  <a class="nav" href="/api/biblioteca/libros/">▤ <span>Biblioteca universitaria</span></a>
+  <a class="nav" href="/api/tienda/productos/">▣ <span>TecnoMarket Perú</span></a>
+  <div class="side-label">DESARROLLO</div>
+  <a class="nav" href="/api/docs/">⌘ <span>Documentación API</span></a>
+  <a class="nav" href="/api/schema/">◇ <span>Esquema OpenAPI</span></a>
+  <a class="nav" href="/admin/">⚙ <span>Administración</span></a>
+  <div class="side-bottom"><span class="dot"></span> Servicios disponibles <small>Entorno local · Django REST</small></div>
+</aside>
+<main id="inicio">
+<header><div><small>ESPACIO DE TRABAJO / DESARROLLO</small><h1>Centro de servicios API</h1><p>Panel de control de los proyectos de biblioteca y comercio electrónico.</p></div><a class="docs" href="/api/docs/">Abrir documentación ↗</a></header>
+<section class="welcome"><div><span class="eyebrow">ENTORNO DE DESARROLLO</span><h2>Dos soluciones.<br>Una arquitectura REST.</h2><p>Servicios organizados, endpoints documentados y datos de prueba para validar los flujos principales.</p></div><div class="welcome-art"><div class="orbit one"></div><div class="orbit two"></div><div class="cube">API</div></div></section>
+<section class="metrics">
+ <article><span class="metric-icon">▤</span><small>CASO 01</small><h3>Biblioteca universitaria</h3><p>Catálogo, usuarios y préstamos</p><a href="/api/biblioteca/libros/">Explorar endpoints →</a></article>
+ <article><span class="metric-icon">▣</span><small>CASO 02</small><h3>TecnoMarket Perú</h3><p>Productos, carrito, órdenes y reseñas</p><a href="/api/tienda/productos/">Explorar endpoints →</a></article>
+ <article><span class="metric-icon">⌘</span><small>DOCUMENTACIÓN</small><h3>OpenAPI 3.0</h3><p>Consulta interactiva de operaciones</p><a href="/api/docs/">Ver Swagger →</a></article>
+</section>
+<section class="lower"><div class="panel"><div class="panel-head"><div><small>ARQUITECTURA</small><h3>Servicios disponibles</h3></div><span class="status">● Operativo</span></div>
+<div class="service"><div class="service-icon">B</div><div><b>Biblioteca API</b><small>/api/biblioteca/</small></div><span>REST</span></div>
+<div class="service"><div class="service-icon">T</div><div><b>TecnoMarket API</b><small>/api/tienda/</small></div><span>REST</span></div>
+<div class="service"><div class="service-icon">D</div><div><b>Documentación</b><small>/api/docs/</small></div><span>OpenAPI</span></div>
+</div><div class="panel note"><small>NOTA DEL PROYECTO</small><h3>MANU API HUB</h3><p>Aplicación académica desarrollada para la práctica grupal de la Semana 13 de Desarrollo de Aplicaciones Web.</p><div class="tag">UNCP · Ingeniería de Sistemas</div></div></section>
+<footer>MANU API HUB <span>Desarrollo de Aplicaciones Web · 2026</span></footer>
+</main></div>
+<script src="/static/js/app.js"></script>
+</body></html>
